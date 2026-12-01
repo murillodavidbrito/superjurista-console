@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-01T02:20:39.695103+00:00",
+ "gerado": "2026-12-01T02:21:43.253272+00:00",
  "sessoes": {
   "PJe": {
-   "nivel": "ok",
-   "ate": "7h06",
-   "nota": ""
+   "nivel": "aviso",
+   "ate": "7h05",
+   "nota": "medicao da sessao do pje e anterior a captura mais recente em disco (dizia 'expirada', com JWT ainda vivo) — seguindo mesmo assim"
   },
   "SEEU": {
    "nivel": "aviso",
@@ -17,5 +17,5 @@
    "nota": ""
   }
  },
- "batimento": "2026-12-01T02:20:39.695103+00:00"
+ "batimento": "2026-12-01T02:21:43.253272+00:00"
 }
