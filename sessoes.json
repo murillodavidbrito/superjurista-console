@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-02T04:40:01.261609+00:00",
+ "gerado": "2026-12-02T04:41:05.286557+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "aviso",
-   "ate": "2 min",
-   "nota": "sessao vence as 01:42 (em 2 min) — tenha o certificado digital a mao"
+   "ate": "",
+   "nota": "sessao vence as 01:42 (em 0 min) — tenha o certificado digital a mao"
   },
   "SEEU": {
    "nivel": "aviso",
@@ -17,5 +17,5 @@
    "nota": ""
   }
  },
- "batimento": "2026-12-02T04:40:01.261609+00:00"
+ "batimento": "2026-12-02T04:41:05.286557+00:00"
 }
