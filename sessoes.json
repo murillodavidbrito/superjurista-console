@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-04T14:07:19.272301+00:00",
+ "gerado": "2026-12-04T14:08:23.461266+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "aviso",
-   "ate": "4h54",
+   "ate": "4h53",
    "nota": "estado da sessao do pje inconclusivo (rede?) — seguindo mesmo assim"
   },
   "SEEU": {
@@ -17,5 +17,5 @@
    "nota": "estado da sessao do midias inconclusivo (rede?) — seguindo mesmo assim"
   }
  },
- "batimento": "2026-12-04T14:07:19.272301+00:00"
+ "batimento": "2026-12-04T14:08:23.461266+00:00"
 }
