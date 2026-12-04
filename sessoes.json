@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-04T19:05:24.170724+00:00",
+ "gerado": "2026-12-04T19:06:28.378537+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "aviso",
-   "ate": "3h41",
+   "ate": "3h40",
    "nota": "medicao da sessao do pje descreve um login anterior (dizia 'expirada', sid diferente do login atual) — seguindo mesmo assim"
   },
   "SEEU": {
@@ -17,5 +17,5 @@
    "nota": ""
   }
  },
- "batimento": "2026-12-04T19:05:24.170724+00:00"
+ "batimento": "2026-12-04T19:06:28.378537+00:00"
 }
