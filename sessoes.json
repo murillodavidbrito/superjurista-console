@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-04T22:21:44.121018+00:00",
+ "gerado": "2026-12-04T22:22:48.065329+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "ok",
-   "ate": "5h33",
+   "ate": "5h32",
    "nota": ""
   },
   "SEEU": {
@@ -17,5 +17,5 @@
    "nota": "sessao do midias indisponivel (ausente). Rode: python .claude/skills/pje-download-tjba/scripts/extrair_cookies_har.py --auto --abrir-pje (revalida ao vivo)."
   }
  },
- "batimento": "2026-12-04T22:21:44.121018+00:00"
+ "batimento": "2026-12-04T22:22:48.065329+00:00"
 }
