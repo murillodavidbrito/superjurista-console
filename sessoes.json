@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-08T09:57:30.004601+00:00",
+ "gerado": "2026-12-08T09:58:34.292011+00:00",
  "sessoes": {
   "PJe": {
-   "nivel": "aviso",
-   "ate": "3h36",
-   "nota": "estado da sessao do pje inconclusivo (rede?) — seguindo mesmo assim"
+   "nivel": "ok",
+   "ate": "3h34",
+   "nota": ""
   },
   "SEEU": {
    "nivel": "aviso",
@@ -17,5 +17,5 @@
    "nota": "estado da sessao do midias inconclusivo (rede?) — seguindo mesmo assim"
   }
  },
- "batimento": "2026-12-08T09:57:30.004601+00:00"
+ "batimento": "2026-12-08T09:58:34.292011+00:00"
 }
