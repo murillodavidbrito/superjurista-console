@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-08T09:58:34.292011+00:00",
+ "gerado": "2026-12-08T09:59:38.889707+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "ok",
-   "ate": "3h34",
+   "ate": "3h33",
    "nota": ""
   },
   "SEEU": {
@@ -12,10 +12,10 @@
    "nota": "sem vigia de sessão — o SEEU não é monitorado; pode estar viva"
   },
   "PJe Mídias": {
-   "nivel": "aviso",
+   "nivel": "ok",
    "ate": "",
-   "nota": "estado da sessao do midias inconclusivo (rede?) — seguindo mesmo assim"
+   "nota": ""
   }
  },
- "batimento": "2026-12-08T09:58:34.292011+00:00"
+ "batimento": "2026-12-08T09:59:38.889707+00:00"
 }
