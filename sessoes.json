@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-08T02:55:48.988253+00:00",
+ "gerado": "2026-12-08T02:56:53.087036+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "ok",
-   "ate": "6h37",
+   "ate": "6h36",
    "nota": ""
   },
   "SEEU": {
@@ -12,10 +12,10 @@
    "nota": "sem vigia de sessão — o SEEU não é monitorado; pode estar viva"
   },
   "PJe Mídias": {
-   "nivel": "ok",
+   "nivel": "erro",
    "ate": "",
-   "nota": ""
+   "nota": "sessao do midias indisponivel (expirada). Rode: python .claude/skills/pje-download-tjba/scripts/extrair_cookies_har.py --auto --abrir-pje (revalida ao vivo)."
   }
  },
- "batimento": "2026-12-08T02:55:48.988253+00:00"
+ "batimento": "2026-12-08T02:56:53.087036+00:00"
 }
