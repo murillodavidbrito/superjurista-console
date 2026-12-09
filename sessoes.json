@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-09T03:00:43.595532+00:00",
+ "gerado": "2026-12-09T03:17:13.592970+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "aviso",
-   "ate": "54 min",
+   "ate": "37 min",
    "nota": "medicao da sessao do pje e anterior a captura mais recente em disco (dizia 'expirada', com JWT ainda vivo) — seguindo mesmo assim"
   },
   "SEEU": {
@@ -14,8 +14,8 @@
   "PJe Mídias": {
    "nivel": "erro",
    "ate": "",
-   "nota": "vigia de sessao parado ha 69 min — o daemon pode ter morrido. Confira com: python scripts/captura_sessao_pje.py --status"
+   "nota": "vigia de sessao parado ha 86 min — o daemon pode ter morrido. Confira com: python scripts/captura_sessao_pje.py --status"
   }
  },
- "batimento": "2026-12-09T03:00:43.595532+00:00"
+ "batimento": "2026-12-09T03:17:13.592970+00:00"
 }
