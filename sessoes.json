@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-09T03:33:45.945756+00:00",
+ "gerado": "2026-12-09T04:05:42.029530+00:00",
  "sessoes": {
   "PJe": {
-   "nivel": "aviso",
-   "ate": "21 min",
-   "nota": "medicao da sessao do pje e anterior a captura mais recente em disco (dizia 'expirada', com JWT ainda vivo) — seguindo mesmo assim"
+   "nivel": "erro",
+   "ate": "",
+   "nota": "sessao do pje indisponivel (expirada). Rode: python .claude/skills/pje-download-tjba/scripts/extrair_cookies_har.py --auto --abrir-pje (revalida ao vivo)."
   },
   "SEEU": {
    "nivel": "aviso",
@@ -14,8 +14,8 @@
   "PJe Mídias": {
    "nivel": "erro",
    "ate": "",
-   "nota": "vigia de sessao parado ha 102 min — o daemon pode ter morrido. Confira com: python scripts/captura_sessao_pje.py --status"
+   "nota": "vigia de sessao parado ha 134 min — o daemon pode ter morrido. Confira com: python scripts/captura_sessao_pje.py --status"
   }
  },
- "batimento": "2026-12-09T03:33:45.945756+00:00"
+ "batimento": "2026-12-09T04:05:42.029530+00:00"
 }
