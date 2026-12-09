@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T11:03:56.067128+00:00",
+ "gerado": "2026-12-09T11:35:01.497425+00:00",
  "sessoes": {
   "PJe": {
    "nivel": "erro",
@@ -14,8 +14,8 @@
   "PJe Mídias": {
    "nivel": "erro",
    "ate": "",
-   "nota": "vigia de sessao parado ha 134 min — o daemon pode ter morrido. Confira com: python scripts/captura_sessao_pje.py --status"
+   "nota": "vigia de sessao parado ha 165 min — o daemon pode ter morrido. Confira com: python scripts/captura_sessao_pje.py --status"
   }
  },
- "batimento": "2026-12-09T11:03:56.067128+00:00"
+ "batimento": "2026-12-09T11:35:01.497425+00:00"
 }
